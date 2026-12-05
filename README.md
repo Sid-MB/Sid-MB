@@ -4,7 +4,7 @@ Welcome to my profile!
 
 I'm a Computer Science student at Stanford University.
 
-I am currently a language models researcher at Stanford AI Lab under Prof. Chris Potts. I founded [Pocket Congress](https://sidmb.com/articles/pocket-congress), an iOS app that won the Congressional App Challenge. I've also worked at Apple and as a research fellow at [MATS](https://matsprogram.org/) Learn more about me on [my website](https://sidmb.com) or send me an email.
+I am currently a language models researcher at Stanford AI Lab under Prof. Chris Potts. I founded [Pocket Congress](https://sidmb.com/articles/pocket-congress), an iOS app that won the Congressional App Challenge. I've also worked at Apple and as a research fellow at [MATS](https://matsprogram.org/). Learn more about me on [my website](https://sidmb.com) or send me an email.
 
 Sincerely,
 
